@@ -1,6 +1,6 @@
 cask "kliploft" do
-  version "2.68"
-  sha256 "79a617686815aedfc3f8ef3b07f43f3a5c85be2cce136a8ff93798d2d67750a5"
+  version "2.69"
+  sha256 "bef50db0b4f4f08ac3f4c4b5989a12c65d793f789a694078ee6a06cf3b125b39"
 
   # Counts the install on kliploft.app, then redirects to /downloads/Klip-#{version}.dmg (see README)
   url "https://www.kliploft.app/brew/Klip-#{version}.dmg"
